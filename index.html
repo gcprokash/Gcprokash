@@ -1,13 +1,20 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="bn" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>প্রকাশ চন্দ্র দাসের ব্যক্তিগত ওয়েবসাইট</title>
+  <title>Prokash Chandra | Personal Portfolio</title>
+  <meta name="description" content="Prokash Chandra — frontend development, teaching, creative projects and professional interests.">
+  <meta name="theme-color" content="#100b20">
+  <meta name="robots" content="index, follow">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
-<body>
+<body class="lang-bn">
+  <div class="site-controls" aria-label="Display settings">
+    <button type="button" id="language-toggle" aria-label="Switch language">English</button>
+    <button type="button" id="theme-toggle" aria-label="Switch color theme">Light mode</button>
+  </div>
   
 
  <!-- টপবার সেকশন -->
@@ -36,11 +43,6 @@
       <div class="name-large">প্রকাশ চন্দ্র দাস</div>
       <div class="name-large">Prokash Chandra Das</div>
 
-      <span class="bangla">পিতা: গৌরাঙ্গ চন্দ্র দাস</span>
-      <span class="english">Father: Gouranga Chandra Das</span>
-
-      <span class="bangla">মাতা: পিংকি রানী দাস</span>
-      <span class="english">Mother: Pinky Rani Das</span>
     </div>
   </div>
 </header>
@@ -91,44 +93,13 @@
 </main>
    <!-- মেইন সেকশন -->
   
-   <!-- ঠিকানা সেকশন -->
+   <!-- Public location only; detailed residential address removed -->
 <section id="address" class="reveal">
-  <h2>~: আমার ঠিকানা : My Address :~</h2>
-  <div class="address-wrapper">
-    <ul class="address-left">
-      <li class="addr-item"><span>🏠</span> গ্রাম : বাহির শিমুল (৪নং ওয়ার্ড)</li>
-      <li class="addr-item"><span>✉️</span> ডাকঘর : বাহির শিমুল (২২৫০)</li>
-      <li class="addr-item"><span>🌍</span> ইউনিয়ন : আমতৈল</li>
-      <li class="addr-item"><span>🗺️</span> উপজেলা : হালুয়াঘাট</li>
-      <li class="addr-item"><span>🏛️</span> জেলা : ময়মনসিংহ</li>
-      <li class="addr-item"><span>🗺️</span> বিভাগ : ময়মনসিংহ</li>
-      <li class="addr-item"><span>🇧🇩</span> দেশ : বাংলাদেশ</li>
-      <li class="addr-item"><span>🌐</span> মহাদেশ : এশিয়া</li>
-      <li class="addr-item"><span>🌍</span> গ্রহ : পৃথিবী</li>
-      <li class="addr-item"><span>☀️</span> সৌরজগৎ : সূর্য কেন্দ্রিক</li>
-      <li class="addr-item"><span>🌌</span> ছায়াপথ : আকাশগঙ্গা</li>
-      <li class="addr-item"><span>🌀</span> সুপারক্লাস্টার : ল্যানিয়াকিয়া</li>
-      <li class="addr-item"><span>✨</span> মহাবিশ্ব : দৃশ্যমান মহাবিশ্ব</li>
-    </ul>
-
-    <ul class="address-right">
-      <li class="addr-item"><span>🏠</span> Village : Bahir Simul (Word No 4)</li>
-      <li class="addr-item"><span>✉️</span> Post Office : Bahir Simul (2250)</li>
-      <li class="addr-item"><span>🌍</span> Union : Amtail</li>
-      <li class="addr-item"><span>🗺️</span> Upazila : Haluaghat</li>
-      <li class="addr-item"><span>🏛️</span> District : Mymensingh</li>
-      <li class="addr-item"><span>🗺️</span> Division : Mymensingh</li>
-      <li class="addr-item"><span>🇧🇩</span> Country : Bangladesh</li>
-      <li class="addr-item"><span>🌐</span> Continent : Asia</li>
-      <li class="addr-item"><span>🌍</span> Planet : Earth</li>
-      <li class="addr-item"><span>☀️</span> Solar System : Sun-Centric</li>
-      <li class="addr-item"><span>🌌</span> Galaxy : Milky Way</li>
-      <li class="addr-item"><span>🌀</span> Supercluster : Laniakea</li>
-      <li class="addr-item"><span>✨</span> Universe : Observable Universe</li>
-    </ul>
-  </div>
+  <h2>অবস্থান : Location</h2>
+  <p class="bn-text">ময়মনসিংহ, বাংলাদেশ</p>
+  <p class="en-text">Mymensingh, Bangladesh</p>
 </section>
-   <!-- ঠিকানা সেকশন -->
+
     
    <!-- শিক্ষা সেকশন -->
   <section id="education">
@@ -569,6 +540,7 @@
   <div class="contact-form">
     <h2>~: যোগাযোগ করুন : Get in Touch :~</h2>
     <form action="https://formspree.io/f/xzzrdrag" method="POST">
+      <div class="form-honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off"></div>
       <div class="form-group">
         <label for="name">আপনার নাম (Your Name)</label>
         <input type="text" id="name" name="name" placeholder="আপনার নাম লিখুন (Enter your name)" required>
@@ -591,12 +563,10 @@
 <section class="social-section">
   <div class="social-wrapper">
     <div class="social-links">
-      <a href="https://facebook.com/govindachandra.prokash/" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-      <a href="mailto:pcgovindachandra@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-      <a href="https://wa.me/+8801747796055" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-      <a href="https://twitter.com/@GcProkash" target="_blank" title="Twitter"><i class="fab fa-x"></i></a>
-      <a href="https://t.me/GcPROKASH" target="_blank" title="Telegram"><i class="fab fa-telegram"></i></a>
-      <a href="https://instagram.com/gcprokash" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://facebook.com/govindachandra.prokash/" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://twitter.com/@GcProkash" target="_blank" rel="noopener noreferrer" title="Twitter"><i class="fab fa-x"></i></a>
+      <a href="https://t.me/GcPROKASH" target="_blank" rel="noopener noreferrer" title="Telegram"><i class="fab fa-telegram"></i></a>
+      <a href="https://instagram.com/gcprokash" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
     </div>
 
     <div class="social-marquee">
@@ -605,7 +575,7 @@
   </div>
 </section>
    <!-- ফোটার সেকশন -->
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
   
   
 </body>
