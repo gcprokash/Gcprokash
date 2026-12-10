@@ -1,580 +1,196 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="bn" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prokash Chandra | Personal Portfolio</title>
-  <meta name="description" content="Prokash Chandra — frontend development, teaching, creative projects and professional interests.">
-  <meta name="theme-color" content="#171515">
-  <meta name="robots" content="index, follow">
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151313">
+  <meta name="description" content="Prokash Chandra Das — personal portfolio, education, skills, interests and creative work.">
+  <meta name="author" content="Prokash Chandra Das">
+  <meta name="color-scheme" content="dark light">
+  <title>Prokash Chandra Das — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body class="lang-bn">
-  <div class="site-controls" aria-label="Display settings">
-    <button type="button" id="language-toggle" aria-label="Switch language">English</button>
-    <button type="button" id="theme-toggle" aria-label="Switch color theme">Light mode</button>
-  </div>
-  
-
- <!-- টপবার সেকশন -->
-<section class="top-bar-section reveal">
-  <div class="top-bar">
-    <div class="top-line bangla">
-      ❝ যা হয়েছে তা ভালই হয়েছে,
-      যা হচ্ছে তা ভালই হচ্ছে,
-      যা হবে তাও ভালই হবে ❞
+  <a class="skip-link" href="#main-content"><span data-bn>মূল কনটেন্টে যাও</span><span data-en>Skip to content</span></a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Prokash Chandra home">
+      <span class="brand-mark">PC</span>
+      <span class="brand-name">PROKASH CHANDRA</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about"><span data-bn>পরিচিতি</span><span data-en>About</span></a>
+      <a href="#education"><span data-bn>শিক্ষা</span><span data-en>Education</span></a>
+      <a href="#skills"><span data-bn>দক্ষতা</span><span data-en>Skills</span></a>
+      <a href="#interests"><span data-bn>আগ্রহ</span><span data-en>Interests</span></a>
+      <a href="#contact"><span data-bn>যোগাযোগ</span><span data-en>Contact</span></a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button language-button" id="language-toggle" type="button" aria-label="Switch to English">EN</button>
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to light theme"><i class="fa-regular fa-sun" aria-hidden="true"></i></button>
+      <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
     </div>
-    <div class="bottom-line english">
-      ❝ Whatever happened, happened for good,
-      Whatever is happening, is happening for good,
-      Whatever will happen, will also happen for good ❞
-    </div>
-  </div>
-</section>
-   <!-- টপবার সেকশন -->
-  
-  
-  
-   <!-- হেডার সেকশন -->
-<header class="profile-header">
-  <div class="profile-box">
-    <div class="row">
-      <div class="name-large name-bn">প্রকাশ চন্দ্র দাস</div>
-      <div class="name-large name-en">Prokash Chandra Das</div>
+  </header>
 
-    </div>
-  </div>
-</header>
-   <!-- হেডার সেকশন -->
-  
-  <section id="quote-section">
-  <div class="quote-box">
-    <p id="quote-text">❝ যা হয়েছে তা ভালই হয়েছে ❞</p>
-    <p id="quote-translation">❝ Whatever happened was good. ❞</p>
-  </div>
-</section>
-  
-   <!-- মেইন সেকশন -->
-  <main>
-  <section id="about">
-    <h2>~: আমার সম্পর্কে : About Myself :~</h2>
-
-    <p>
-      আমি একজন <strong>ফ্রন্টএন্ড ডেভেলপার</strong>, যার আগ্রহ
-      <strong>ইন্টারেক্টিভ ওয়েব ডিজাইন</strong> ও
-      <strong>ক্রিয়েটিভ ইউজার ইন্টারফেস</strong> তৈরিতে।
-    </p>
-    
-    <p>
-      এছাড়াও <strong>শিক্ষকতায় সময় কাটাতে</strong> ভালো লাগে।
-      <strong>নতুন কিছু শিখতে ও শেখাতে</strong> পছন্দ করি।
-    </p>
-    
-    <p>
-      <strong>আমি এক ঈশ্বরে বিশ্বাস করি, সৃষ্টিকর্তা মহান।</strong>
-    </p>
-
-    <p>
-      I am a <strong>Frontend Developer</strong> with an interest in
-      <strong>Interactive Web Design</strong> and
-      <strong>Creative User Interface</strong> development.
-    </p>
-
-    <p>
-      I also enjoy <strong>spending time in teaching</strong>.
-      I <strong>love learning and sharing new things</strong>.
-    </p>
-
-    <p>
-      <strong>I believe in one God, the Creator is Great.</strong>
-    </p>
-  </section>
-</main>
-   <!-- মেইন সেকশন -->
-  
-   <!-- Public location only; detailed residential address removed -->
-<section id="address" class="reveal">
-  <h2>অবস্থান : Location</h2>
-  <p class="bn-text">ময়মনসিংহ, বাংলাদেশ</p>
-  <p class="en-text">Mymensingh, Bangladesh</p>
-</section>
-
-    
-   <!-- শিক্ষা সেকশন -->
-  <section id="education">
-  <h2>~: শিক্ষাগত যোগ্যতা : Academic Qualification :~</h2>
-  <div class="timeline">
-
-    <div class="timeline-item">
-      <div class="edu-box">
-        <div class="edu-bn">
-          <h3>পি.এস.সি</h3>
-          <p>প্রতিষ্ঠান: বাদে বাহির শিমুল সরকারী প্রাথমিক বিদ্যালয় (BBSGPS)</p>
-          <p>উত্তীর্ণ: ২০১০</p>
-          <p><span class="grade">বিভাগ: প্রথম বিভাগ</span></p>
+  <main id="main-content">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-bn>ব্যক্তিগত পোর্টফোলিও</span><span data-en>PERSONAL PORTFOLIO</span></p>
+        <h1><span data-bn>প্রকাশ চন্দ্র দাস</span><span data-en>Prokash Chandra Das</span></h1>
+        <p class="hero-role"><span data-bn>ফ্রন্টএন্ড ডেভেলপমেন্ট · শিক্ষা · সৃজনশীল কাজ</span><span data-en>Frontend Development · Education · Creative Work</span></p>
+        <p class="hero-intro">
+          <span data-bn>নতুন কিছু শেখা, নিজের মতো করে তৈরি করা এবং শেখা বিষয় অন্যের সঙ্গে ভাগ করে নেওয়ার মধ্যেই আমার আগ্রহ।</span>
+          <span data-en>I enjoy learning, building things in my own way, and sharing what I learn with others.</span>
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#about"><span data-bn>আমার সম্পর্কে জানো</span><span data-en>Explore my profile</span><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+          <a class="text-link" href="#contact"><span data-bn>যোগাযোগ</span><span data-en>Get in touch</span><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
         </div>
-        <div class="edu-en">
-          <h3>P.S.C</h3>
-          <p>Institute: Bade Bahir Simul Govt Primary School (BBGPS)</p>
-          <p>Passing Year: 2010</p>
-          <p><span class="grade">Class: First Class</span></p>
+        <div class="hero-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span data-bn>ময়মনসিংহ, বাংলাদেশ</span><span data-en>Mymensingh, Bangladesh</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-frame">
+          <div class="art-topline"><span>EST.</span><span>PERSONAL / 01</span></div>
+          <div class="art-monogram">P<span>.</span>C</div>
+          <div class="art-rule"></div>
+          <p>LEARN<br>CREATE<br>SHARE.</p>
+          <div class="art-bottom"><span>PROKASH CHANDRA</span><span>MMXXVI</span></div>
+        </div>
+        <span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span>
+      </div>
+    </section>
+
+    <section class="quote-strip section-wrap" aria-label="Personal motto">
+      <span class="quote-mark">“</span>
+      <p><span data-bn>যা হয়েছে তা ভালই হয়েছে, যা হচ্ছে তা ভালই হচ্ছে, যা হবে তাও ভালই হবে।</span><span data-en>Whatever happened was for good, whatever is happening is for good, and whatever will happen will also be for good.</span></p>
+      <span class="quote-credit">— A thought I value</span>
+    </section>
+
+    <section class="content-section section-wrap" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / <span data-bn>পরিচিতি</span><span data-en>INTRODUCTION</span></p>
+        <h2><span data-bn>আমার সম্পর্কে</span><span data-en>A little about me</span></h2>
+      </div>
+      <div class="about-layout">
+        <p class="about-lead"><span data-bn>আমি একজন ফ্রন্টএন্ড ডেভেলপার। ইন্টারেক্টিভ ওয়েব ডিজাইন ও ব্যবহারবান্ধব ইউজার ইন্টারফেস তৈরিতে আমার আগ্রহ রয়েছে।</span><span data-en>I am a frontend developer interested in interactive web design and creating useful, approachable user interfaces.</span></p>
+        <div class="about-details">
+          <p><span data-bn>শিক্ষকতায় সময় কাটাতে ভালো লাগে। নতুন কিছু শিখতে ও শেখাতে পছন্দ করি।</span><span data-en>I enjoy teaching, and I like learning new things and sharing them with others.</span></p>
+          <p><span data-bn>আমি এক ঈশ্বরে বিশ্বাস করি; সৃষ্টিকর্তা মহান।</span><span data-en>I believe in one God; the Creator is great.</span></p>
+          <div class="about-note"><span class="note-index">NOTE 01</span><span data-bn>শেখা কখনো থেমে থাকে না।</span><span data-en>Learning never really stops.</span></div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="timeline-item">
-      <div class="edu-box">
-        <div class="edu-bn">
-          <h3>জে.এস.সি</h3>
-          <p>প্রতিষ্ঠান: বাহির শিমুল উচ্চ বিদ্যালয় (BSHS)</p>
-          <p>উত্তীর্ণ: ২০১৩</p>
-          <p><span class="grade">জি.পি.এ: ৫.০০</span></p>
-        </div>
-        <div class="edu-en">
-          <h3>J.S.C</h3>
-          <p>Institute: Bahir Simul High School (BSHS)</p>
-          <p>Passing Year: 2013</p>
-          <p><span class="grade">GPA: 5.00</span></p>
-        </div>
+    <section class="content-section section-wrap" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">02 / <span data-bn>শিক্ষা</span><span data-en>EDUCATION</span></p>
+        <h2><span data-bn>শিক্ষাগত যোগ্যতা</span><span data-en>Academic background</span></h2>
+        <p class="section-description"><span data-bn>আমার শিক্ষাজীবনের গুরুত্বপূর্ণ ধাপগুলো।</span><span data-en>Key milestones in my academic journey.</span></p>
       </div>
-    </div>
+      <div class="education-list">
+        <article class="education-item"><span class="education-year">2010</span><div><h3><span data-bn>প্রাথমিক শিক্ষা সমাপনী (পি.এস.সি)</span><span data-en>Primary School Certificate (P.S.C)</span></h3><p><span data-bn>বাদে বাহির শিমুল সরকারি প্রাথমিক বিদ্যালয় (BBSGPS)</span><span data-en>Bade Bahir Simul Government Primary School (BBSGPS)</span></p><span class="education-result"><span data-bn>প্রথম বিভাগ</span><span data-en>First Division</span></span></div></article>
+        <article class="education-item"><span class="education-year">2013</span><div><h3><span data-bn>জুনিয়র স্কুল সার্টিফিকেট (জে.এস.সি)</span><span data-en>Junior School Certificate (J.S.C)</span></h3><p><span data-bn>বাহির শিমুল উচ্চ বিদ্যালয় (BSHS)</span><span data-en>Bahir Simul High School (BSHS)</span></p><span class="education-result">GPA 5.00</span></div></article>
+        <article class="education-item"><span class="education-year">2016</span><div><h3><span data-bn>মাধ্যমিক স্কুল সার্টিফিকেট (এস.এস.সি)</span><span data-en>Secondary School Certificate (S.S.C)</span></h3><p><span data-bn>বাহির শিমুল উচ্চ বিদ্যালয় (BSHS)</span><span data-en>Bahir Simul High School (BSHS)</span></p><span class="education-result">GPA 5.00</span></div></article>
+        <article class="education-item"><span class="education-year">2018</span><div><h3><span data-bn>উচ্চ মাধ্যমিক সার্টিফিকেট (এইচ.এস.সি)</span><span data-en>Higher Secondary Certificate (H.S.C)</span></h3><p><span data-bn>কৃষি বিশ্ববিদ্যালয় কলেজ (AUC)</span><span data-en>Agricultural University College (AUC)</span></p><span class="education-result">GPA 3.92</span></div></article>
+        <article class="education-item"><span class="education-year">2022</span><div><h3><span data-bn>বি.এসসি — উদ্ভিদ বিজ্ঞান</span><span data-en>B.Sc — Botany</span></h3><p><span data-bn>নেত্রকোনা সরকারি কলেজ (NGC)</span><span data-en>Netrokona Government College (NGC)</span></p><span class="education-result">CGPA 2.91 / 4.00</span></div></article>
+      </div>
+    </section>
 
-    <div class="timeline-item">
-      <div class="edu-box">
-        <div class="edu-bn">
-          <h3>এস.এস.সি</h3>
-          <p>প্রতিষ্ঠান: বাহির শিমুল উচ্চ বিদ্যালয় (BSHS)</p>
-          <p>উত্তীর্ণ: ২০১৬</p>
-          <p><span class="grade">জি.পি.এ: ৫.০০</span></p>
-        </div>
-        <div class="edu-en">
-          <h3>S.S.C</h3>
-          <p>Institute: Bahir Simul High School (BSHS)</p>
-          <p>Passing Year: 2016</p>
-          <p><span class="grade">GPA: 5.00</span></p>
-        </div>
+    <section class="content-section section-wrap" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">03 / <span data-bn>দক্ষতা</span><span data-en>CAPABILITIES</span></p>
+        <h2><span data-bn>কাজ ও দক্ষতা</span><span data-en>Skills & capabilities</span></h2>
+        <p class="section-description"><span data-bn>যেসব বিষয়ে কাজ করি, শিখি এবং আরও দক্ষ হওয়ার চেষ্টা করি।</span><span data-en>Areas I work with, keep learning, and continue to develop.</span></p>
       </div>
-    </div>
+      <div class="skills-list">
+        <article class="skill-row"><span class="skill-number">01</span><div><h3>HTML & CSS</h3><p><span data-bn>ওয়েবসাইটের কাঠামো, বিন্যাস ও ভিজ্যুয়াল ডিজাইন।</span><span data-en>Web structure, layout, and visual styling.</span></p></div><i class="fa-solid fa-code" aria-hidden="true"></i></article>
+        <article class="skill-row"><span class="skill-number">02</span><div><h3>JavaScript & Web Development</h3><p><span data-bn>ডাইনামিক ও ইন্টারঅ্যাকটিভ ওয়েব ফিচার তৈরি।</span><span data-en>Building dynamic and interactive web features.</span></p></div><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></article>
+        <article class="skill-row"><span class="skill-number">03</span><div><h3>Subtitle Creation</h3><p><span data-bn>ভিডিওর জন্য সাবটাইটেল তৈরি, অনুবাদ ও সময় মেলানো।</span><span data-en>Creating, translating, and synchronising video subtitles.</span></p></div><i class="fa-solid fa-closed-captioning" aria-hidden="true"></i></article>
+        <article class="skill-row"><span class="skill-number">04</span><div><h3>Video Editing</h3><p><span data-bn>ভিডিও সম্পাদনা ও পরিপাটি করে উপস্থাপন।</span><span data-en>Editing and preparing video content for presentation.</span></p></div><i class="fa-solid fa-film" aria-hidden="true"></i></article>
+        <article class="skill-row"><span class="skill-number">05</span><div><h3>Sound & Audio</h3><p><span data-bn>অডিও সেটআপ, সাউন্ড মিক্সিং ও মিডিয়া নিয়ে কাজ।</span><span data-en>Audio setup, sound mixing, and media workflows.</span></p></div><i class="fa-solid fa-wave-square" aria-hidden="true"></i></article>
+        <article class="skill-row"><span class="skill-number">06</span><div><h3>Teaching & ICT</h3><p><span data-bn>শিক্ষার্থীদের ICT ও অন্যান্য বিষয় সহজভাবে বোঝানো।</span><span data-en>Explaining ICT and other subjects in an accessible way.</span></p></div><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></article>
+        <article class="skill-row"><span class="skill-number">07</span><div><h3>Communication</h3><p><span data-bn>নিজের ভাবনা পরিষ্কারভাবে প্রকাশ ও উপস্থাপন।</span><span data-en>Presenting ideas clearly and communicating with others.</span></p></div><i class="fa-solid fa-comments" aria-hidden="true"></i></article>
+        <article class="skill-row"><span class="skill-number">08</span><div><h3>Networking Basics</h3><p><span data-bn>কম্পিউটার নেটওয়ার্ক ও ইন্টারনেট প্রটোকলের প্রাথমিক ধারণা।</span><span data-en>Fundamentals of computer networks and internet protocols.</span></p></div><i class="fa-solid fa-network-wired" aria-hidden="true"></i></article>
+      </div>
+    </section>
 
-    <div class="timeline-item">
-      <div class="edu-box">
-        <div class="edu-bn">
-          <h3>এইচ.এস.সি</h3>
-          <p>প্রতিষ্ঠান: কৃষি বিশ্ববিদ্যালয় কলেজ (AUC)</p>
-          <p>উত্তীর্ণ: ২০১৮</p>
-          <p><span class="grade">জি.পি.এ: ৩.৯২</span></p>
-        </div>
-        <div class="edu-en">
-          <h3>H.S.C</h3>
-          <p>Institute: Agricultural University College (AUC)</p>
-          <p>Passing Year: 2018</p>
-          <p><span class="grade">GPA: 3.92</span></p>
-        </div>
+    <section class="content-section section-wrap" id="languages">
+      <div class="section-heading">
+        <p class="eyebrow">04 / <span data-bn>ভাষা</span><span data-en>LANGUAGES</span></p>
+        <h2><span data-bn>ভাষার সঙ্গে পরিচয়</span><span data-en>Languages I use and understand</span></h2>
       </div>
-    </div>
+      <div class="language-list">
+        <div class="language-item"><span>বাংলা</span><span>Bangla</span><small><span data-bn>মাতৃভাষা</span><span data-en>Native</span></small></div>
+        <div class="language-item"><span>ইংরেজি</span><span>English</span><small><span data-bn>প্রাতিষ্ঠানিক শিক্ষা ও যোগাযোগে ব্যবহার</span><span data-en>Used in academic study and communication</span></small></div>
+        <div class="language-item"><span>হিন্দি</span><span>Hindi</span><small><span data-bn>চলচ্চিত্র ও কথোপকথনের মাধ্যমে শেখা</span><span data-en>Learned through films and conversation</span></small></div>
+        <div class="language-item"><span>উর্দু</span><span>Urdu</span><small><span data-bn>ধর্মীয় ও সাংস্কৃতিক প্রেক্ষাপটে বোঝার যোগ্যতা</span><span data-en>Understandable in cultural and religious contexts</span></small></div>
+        <div class="language-item"><span>পাঞ্জাবি</span><span>Punjabi</span><small><span data-bn>গান ও ভিডিওর মাধ্যমে শোনা ও বোঝা</span><span data-en>Familiar through music and videos</span></small></div>
+        <div class="language-item"><span>ওড়িয়া</span><span>Odia</span><small><span data-bn>ভাষা ও সংস্কৃতি সম্পর্কে আগ্রহ থেকে শেখা</span><span data-en>Learning from an interest in the language and culture</span></small></div>
+      </div>
+    </section>
 
-    <div class="timeline-item">
-      <div class="edu-box">
-        <div class="edu-bn">
-          <h3>বি.এসসি (উদ্ভিদ বিজ্ঞান)</h3>
-          <p>প্রতিষ্ঠান: নেত্রকোনা সরকারি কলেজ (NGC)</p>
-          <p>উত্তীর্ণ: ২০২২</p>
-          <p><span class="grade">সি.জি.পি.এ: ২.৯১</span></p>
-        </div>
-        <div class="edu-en">
-          <h3>B.Sc (Botany)</h3>
-          <p>Institute: Netrokona Govt. College (NGC)</p>
-          <p>Passing Year: 2022</p>
-          <p><span class="grade">CGPA: 2.91</span></p>
-        </div>
+    <section class="content-section section-wrap" id="interests">
+      <div class="section-heading">
+        <p class="eyebrow">05 / <span data-bn>ব্যক্তিগত আগ্রহ</span><span data-en>PERSONAL INTERESTS</span></p>
+        <h2><span data-bn>কাজের বাইরেও</span><span data-en>Beyond the work</span></h2>
       </div>
-    </div>
-  </div>
-</section>
-   <!-- শিক্ষা সেকশন -->
-  
-    
-<!-- কর্ম দক্ষতা সেকশন শুরু -->
-<section id="skills">
-  <h2>~: কর্ম দক্ষতা : Professional Skills :~</h2>
+      <div class="interest-grid">
+        <article class="interest-card"><span class="interest-index">A</span><i class="fa-solid fa-book-open" aria-hidden="true"></i><h3><span data-bn>বই পড়া</span><span data-en>Reading</span></h3><p><span data-bn>বইয়ের পাতায় নতুন জগৎ খুঁজে পাই। পড়া আমার চিন্তার গভীরতা বাড়ায়।</span><span data-en>Books open new worlds and help me think more deeply.</span></p></article>
+        <article class="interest-card"><span class="interest-index">B</span><i class="fa-solid fa-music" aria-hidden="true"></i><h3><span data-bn>গান শোনা</span><span data-en>Music</span></h3><p><span data-bn>সুরের মধ্যে স্বস্তি খুঁজে পাই; প্রিয় গান মন ভালো করে দেয়।</span><span data-en>Music brings me comfort and changes the mood of a day.</span></p></article>
+        <article class="interest-card"><span class="interest-index">C</span><i class="fa-solid fa-clapperboard" aria-hidden="true"></i><h3><span data-bn>চলচ্চিত্র</span><span data-en>Movies</span></h3><p><span data-bn>গল্প ও দৃশ্যের সমন্বয় উপভোগ করি; ভালো চলচ্চিত্র ভাবায়।</span><span data-en>I enjoy the meeting of storytelling and visual craft.</span></p></article>
+        <article class="interest-card"><span class="interest-index">D</span><i class="fa-solid fa-mountain-sun" aria-hidden="true"></i><h3><span data-bn>ভ্রমণ</span><span data-en>Travel</span></h3><p><span data-bn>নতুন জায়গা, পাহাড়, সমুদ্র ও নদী দেখতে ভালো লাগে।</span><span data-en>I enjoy discovering new places, mountains, seas, and rivers.</span></p></article>
+        <article class="interest-card"><span class="interest-index">E</span><i class="fa-solid fa-volleyball" aria-hidden="true"></i><h3><span data-bn>খেলাধুলা</span><span data-en>Sports</span></h3><p><span data-bn>খেলাধুলা শরীর ও মনকে সতেজ রাখে; সহযোগিতাও শেখায়।</span><span data-en>Sports refresh the mind and body, and teach cooperation.</span></p></article>
+        <article class="interest-card"><span class="interest-index">F</span><i class="fa-solid fa-sliders" aria-hidden="true"></i><h3><span data-bn>এডিটিং</span><span data-en>Editing</span></h3><p><span data-bn>ছবি, ভিডিও ও অডিও নিয়ে কাজ করে সৃজনশীলতা প্রকাশ করতে ভালো লাগে।</span><span data-en>Editing images, video, and audio is a way to express creativity.</span></p></article>
+      </div>
+    </section>
 
-  <p class="bn-text">
-    দক্ষতা <strong>অর্জন করতে হয়।</strong>  
-    যিনি আগ্রহী <strong>সেই দক্ষতা অর্জন</strong>  
-    করতে <strong>সমর্থ হন। এজন্যে ধৈর্য</strong>  
-    এবং <strong>অন্তর্দৃষ্টি প্রয়োজন।</strong>
-  </p>
-  <p class="en-text">
-    Skills <strong>must be acquired.</strong> One who is eager <strong>can attain those skills</strong>
-    <strong>through perseverance</strong> and <strong>insight.</strong>
-  </p>
+    <section class="content-section section-wrap" id="vision">
+      <div class="section-heading">
+        <p class="eyebrow">06 / <span data-bn>ভবিষ্যৎ ভাবনা</span><span data-en>LOOKING AHEAD</span></p>
+        <h2><span data-bn>যেদিকে এগোতে চাই</span><span data-en>What I hope to build</span></h2>
+      </div>
+      <div class="vision-list">
+        <article><span>01</span><div><h3><span data-bn>প্রযুক্তিতে দক্ষতা অর্জন</span><span data-en>Grow in technology</span></h3><p><span data-bn>প্রোগ্রামিং, ওয়েব ডেভেলপমেন্ট ও সফটওয়্যার ইঞ্জিনিয়ারিংয়ে আরও দক্ষ হওয়া।</span><span data-en>Continue developing skills in programming, web development, and software engineering.</span></p></div></article>
+        <article><span>02</span><div><h3><span data-bn>শিক্ষাদান ও অনুপ্রেরণা</span><span data-en>Teach and encourage</span></h3><p><span data-bn>ইংরেজি, গণিত ও ICT শেখার জন্য একটি বিনামূল্যের শিক্ষা প্ল্যাটফর্ম তৈরি করা।</span><span data-en>Create a free learning platform for English, mathematics, and ICT.</span></p></div></article>
+        <article><span>03</span><div><h3><span data-bn>প্রযুক্তি ছড়িয়ে দেওয়া</span><span data-en>Make technology accessible</span></h3><p><span data-bn>গ্রামের শিশুদের কাছেও প্রযুক্তি জ্ঞান ও শেখার সুযোগ পৌঁছে দেওয়া।</span><span data-en>Help bring technology knowledge and learning opportunities to children in rural communities.</span></p></div></article>
+        <article><span>04</span><div><h3><span data-bn>একজন ভালো মানুষ হওয়া</span><span data-en>Be a better person</span></h3><p><span data-bn>নৈতিক, সদাচারী, বিনয়ী ও মানবিক মানুষ হিসেবে নিজেকে গড়ে তোলা।</span><span data-en>Become a principled, kind, humble, and compassionate person.</span></p></div></article>
+        <article><span>05</span><div><h3><span data-bn>পরিবারের সঙ্গে সুন্দর জীবন</span><span data-en>A peaceful family life</span></h3><p><span data-bn>ভালোবাসা, শান্তি ও পারস্পরিক বন্ধনে পূর্ণ জীবনযাপন।</span><span data-en>Build a life shaped by love, peace, and close family bonds.</span></p></div></article>
+      </div>
+    </section>
 
-  <div class="skills-grid">
-    <div class="skill-box">
-      <i class="fas fa-code"></i>
-      <div class="text">
-        <span class="en">HYPERTEXT MARKUP LANGUAGE</span>
-        <span class="bn">ওয়েবের কাঠামো তৈরি করা হয় এইচটিএমএল দ্বারা।</span>
-      </div>
-    </div>
+    <section class="time-section section-wrap">
+      <div class="time-copy"><p class="eyebrow">A MOMENT IN TIME</p><h2><span data-bn>সময় হলো জীবন</span><span data-en>Time is life</span></h2><p><span data-bn>প্রতিটি মুহূর্তের মূল্য আছে।</span><span data-en>Every moment has its own value.</span></p></div>
+      <div class="clock-panel"><div id="time" aria-live="off">--:--:--</div><p id="date-en"></p><p id="date-bn"></p><p id="date-hijri"></p></div>
+    </section>
 
-    <div class="skill-box">
-      <i class="fab fa-css3-alt"></i>
-      <div class="text">
-        <span class="en">CASCADING STYLE SHEETS</span>
-        <span class="bn">ওয়েব ডিজাইনের রূপ ও রঙের নিয়ন্ত্রণ দেয়।</span>
-      </div>
-    </div>
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-intro"><p class="eyebrow">07 / CONTACT</p><h2><span data-bn>কথা বলতে চাইলে</span><span data-en>Let's get in touch</span></h2><p><span data-bn>কোনো প্রশ্ন, মতামত বা কাজের বিষয়ে যোগাযোগ করতে পারো।</span><span data-en>For questions, feedback, or work-related conversations, feel free to send a message.</span></p></div>
+      <form class="contact-form" action="https://formspree.io/f/xzzrdrag" method="POST">
+        <div class="form-honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+        <label for="name"><span data-bn>তোমার নাম</span><span data-en>Your name</span></label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="Name" required>
+        <label for="email"><span data-bn>ইমেইল ঠিকানা</span><span data-en>Email address</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="Email" required>
+        <label for="message"><span data-bn>বার্তা</span><span data-en>Message</span></label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+        <button class="button button-primary send-button" type="submit"><span data-bn>বার্তা পাঠাও</span><span data-en>Send message</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+      </form>
+    </section>
+  </main>
 
-    <div class="skill-box">
-      <i class="fab fa-js"></i>
-      <div class="text">
-        <span class="en">JAVASCRIPT PROJECT</span>
-        <span class="bn">ডাইনামিক ও ইন্টার‍্যাকটিভ ফিচার তৈরি করা হয়।</span>
-      </div>
+  <footer class="site-footer section-wrap">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">PC</span><span class="brand-name">PROKASH CHANDRA</span></a>
+    <div class="social-links" aria-label="Social profiles">
+      <a href="https://facebook.com/govindachandra.prokash/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://twitter.com/GcProkash" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://t.me/GcPROKASH" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+      <a href="https://instagram.com/gcprokash" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
     </div>
-
-    <div class="skill-box">
-      <i class="fas fa-laptop-code"></i>
-      <div class="text">
-        <span class="en">WEB DEVELOPMENT</span>
-        <span class="bn">একটি পূর্ণাঙ্গ ও কার্যকর ওয়েবসাইট তৈরি করা।</span>
-      </div>
-    </div>
-
-    <div class="skill-box">
-      <i class="fas fa-language"></i>
-      <div class="text">
-        <span class="en">SUBTITLE CREATION</span>
-        <span class="bn">ভিডিওর জন্য সাবটাইটেল তৈরি ও অনুবাদ করা।</span>
-      </div>
-    </div>
-
-    <div class="skill-box">
-      <i class="fas fa-photo-video"></i>
-      <div class="text">
-        <span class="en">VIDEO EDITING</span>
-        <span class="bn">ভিডিও কেটে সাজিয়ে উপস্থাপনযোগ্য করা।</span>
-      </div>
-    </div>
-
-    <div class="skill-box">
-      <i class="fas fa-volume-up"></i>
-      <div class="text">
-        <span class="en">SOUND MIXING</span>
-        <span class="bn">সাউন্ড সেটআপ ও মিক্সিংয়ের দক্ষতা।</span>
-      </div>
-    </div>
-
-    <div class="skill-box">
-      <i class="fas fa-chalkboard-teacher"></i>
-      <div class="text">
-        <span class="en">TEACHING ICT</span>
-        <span class="bn">তথ্য ও যোগাযোগ প্রযুক্তি শেখানোতে অভিজ্ঞতা।</span>
-      </div>
-    </div>
-
-    <div class="skill-box">
-      <i class="fas fa-comments"></i>
-      <div class="text">
-        <span class="en">PUBLIC SPEAKING</span>
-        <span class="bn">নিজের ভাব প্রকাশে সাবলীল উপস্থাপনা ক্ষমতা।</span>
-      </div>
-    </div>
-
-    <div class="skill-box">
-      <i class="fas fa-network-wired"></i>
-      <div class="text">
-        <span class="en">NETWORKING BASICS</span>
-        <span class="bn">কম্পিউটার নেটওয়ার্ক ও ইন্টারনেট প্রটোকল সম্পর্কে জ্ঞান।</span>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- কর্ম দক্ষতা সেকশন শেষ -->
-  
-  <!-- ভাষা দক্ষতা সেকশন -->
-<section id="language-skills">
-  <h2>~: ভাষা দক্ষতা : Language Skills :~</h2>
-  <p class="intro-text">
-  আমি <strong>বিভিন্ন ভাষায়</strong> দক্ষ এবং এই দক্ষতা আমাকে
-  <strong>যোগাযোগ</strong>, <strong>শিক্ষা</strong>
-  ও <strong>পেশাগত জীবনে</strong> সাহায্য করে।
-</p>
-
-<p class="intro-text">
-  I am <strong>proficient in multiple languages</strong>, and this skill helps me in
-  <strong>communication</strong>, <strong>education</strong>,
-  and <strong>professional life</strong>.
-</p>
-
-  <div class="language-grid">
-    <div class="lang-box">
-      <h3>বাংলা <span>Bangla</span></h3>
-      <p>আমার মাতৃভাষা। লিখিত ও মৌখিক উভয় দিকেই পারদর্শী।</p>
-      <p> My native language; fluent in both spoken and written forms.</p>
-    </div>
-    
-    <div class="lang-box">
-      <h3>ইংরেজি <span>English</span></h3>
-      <p>প্রাতিষ্ঠানিক শিক্ষা ও যোগাযোগে ব্যবহার করি। </p>
-      <p>Used in academic and professional communication.</p>
-    </div>
-    
-    <div class="lang-box">
-      <h3>হিন্দি <span>Hindi</span></h3>
-      <p>চলচ্চিত্র ও কথোপকথনের মাধ্যমে শেখা। </p>
-      <p>Learned through films and conversations.</p>
-    </div>
-    
-    <div class="lang-box">
-      <h3>উর্দু <span>Urdu</span></h3>
-      <p>ধর্মীয় ও সাংস্কৃতিক প্রেক্ষাপটে বোঝার যোগ্যতা।</p>
-      <p>Understandable in cultural and religious contexts.</p>
-    </div>
-    
-    <div class="lang-box">
-      <h3>পাঞ্জাবি <span>Punjabi</span></h3>
-      <p>গান ও ভিডিওর মাধ্যমে শোনা ও বোঝা।</p>
-      <p>Understood through music and videos.</p>
-    </div>
-    
-    <div class="lang-box">
-      <h3>ওড়িয়া <span>Odia</span></h3>
-      <p>ওড়িশার সংস্কৃতি জানতে আগ্রহ থেকে শেখা।</p>
-      <p>Learned from interest in Odia culture and basics are understood.</p>
-    </div>
-  </div>
-</section>
-   <!-- ভাষা দক্ষতা সেকশন -->
-  
-
-   <!-- শখ সেকশন -->
-  <section id="hobbies" class="glow-section">
-  <h2>~: আমার শখ : My Hobbies :~</h2>
-  <div class="hobby-list">
-
-    <div class="hobby-item">
-      <div class="hobby-title-box">
-        <span class="bangla-title">বই পড়া</span>
-        <span class="english-title">Reading Books</span>
-      </div>
-      
-      <div class="hobby-desc-box">
-        <p>বইয়ের পাতায় হারিয়ে যেতে ভালোবাসি।</p>
-        <p>প্রতিটি শব্দ যেন একেকটা নতুন জগৎ।</p>
-        <p>বই পড়া আমার চিন্তার গভীরতা বাড়ায়।</p>
-        <div class="eng-line">
-          <p>I love to get lost in the pages of books.</p>
-          <p>Every word opens a new world to me.</p>
-          <p>Reading deepens my thoughts.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="hobby-item">
-      <div class="hobby-title-box">
-        <span class="bangla-title">গান শোনা</span>
-        <span class="english-title">Listening to Music</span>
-      </div>
-      
-      <div class="hobby-desc-box">
-        <p>সুরের মধ্যেই আমি স্বস্তি খুঁজে পাই।</p>
-        <p>গান আমার চিন্তা বদলায়।</p>
-        <p>মনের অন্ধকারে আলো জ্বালায় প্রিয় সুর।</p>
-        <div class="eng-line">
-          <p>Music brings me peace.</p>
-          <p>It changes my mood and thoughts.</p>
-          <p>Favorite tunes light up my darkness.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="hobby-item">
-      <div class="hobby-title-box">
-        <span class="bangla-title">মুভি দেখা</span>
-        <span class="english-title">Watching Movies</span>
-      </div>
-      
-      <div class="hobby-desc-box">
-        <p>চলচ্চিত্র আমার কল্পনার দরজা খুলে দেয়।</p>
-        <p>গল্প আর ভিজ্যুয়ালের সংমিশ্রণ উপভোগ করি।</p>
-        <p>একটা ভালো মুভি অনেক সময় একটা বইয়ের মতো প্রভাব ফেলে।</p>
-        <div class="eng-line">
-          <p>Movies let my imagination fly.</p>
-          <p>I enjoy their visuals and stories.</p>
-          <p>A good film can leave an impact like a good book.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="hobby-item">
-      <div class="hobby-title-box">
-        <span class="bangla-title">ভ্রমণ</span>
-        <span class="english-title">Travelling</span>
-      </div>
-      
-      <div class="hobby-desc-box">
-        <p>নতুন জায়গা দেখতে ভালোবাসি।</p>
-        <p>প্রতিটি ভ্রমণ আমার মনে নতুন ছাপ ফেলে।</p>
-        <p>পাহাড়, সমুদ্র, নদী — প্রকৃতির সব কিছুই আমাকে টানে।</p>
-        <div class="eng-line">
-          <p>I love discovering new places.</p>
-          <p>Every journey inspires me.</p>
-          <p>Mountains, seas, and rivers always attract me.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="hobby-item">
-      <div class="hobby-title-box">
-        <span class="bangla-title">খেলাধুলা</span>
-        <span class="english-title">Sports</span>
-      </div>
-      
-      <div class="hobby-desc-box">
-        <p>খেলাধুলা শরীরকে যেমন চাঙ্গা রাখে,</p>
-        <p>তেমনি মনকেও সতেজ রাখে।</p>
-        <p>প্রতিযোগিতা ও সহযোগিতা—দুটোই শেখায় খেলা।</p>
-        <div class="eng-line">
-          <p>Sports energize my body.</p>
-          <p>It refreshes my mind as well.</p>
-          <p>Games teach both competition and cooperation.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="hobby-item">
-      <div class="hobby-title-box">
-        <span class="bangla-title">ইডিটিং</span>
-        <span class="english-title">Editing</span>
-      </div>
-      
-      <div class="hobby-desc-box">
-        <p>ছবিতে রঙ আর আলো ছোঁয়াতে ভালোবাসি।</p>
-        <p>ইডিটিং আমার সৃজনশীলতা প্রকাশের মাধ্যম।</p>
-        <p>একটা সাধারণ ছবিকেও অসাধারণ করে তোলার আনন্দ এখানেই।</p>
-        <div class="eng-line">
-          <p>I love playing with light and color in photos.</p>
-          <p>Editing is a way to express my creativity.</p>
-          <p>The joy of turning ordinary into extraordinary lies here.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-   <!-- শখ সেকশন -->
-  
-   <!-- স্বপ্ন সেকশন -->
-   <section id="dream" class="timeline-section">
-  <h2>~: আমার ভবিষ্যৎ স্বপ্ন : Vision of My Future :~</h2>
-  <div class="timeline">
-
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-content">
-        <h3>প্রযুক্তিতে দক্ষতা অর্জন</h3>
-        <p>প্রোগ্রামিং, ওয়েব ডেভেলপমেন্ট ও সফটওয়্যার ইঞ্জিনিয়ারিং-এ পূর্ণ দক্ষতা অর্জনের লক্ষ্য।</p>
-        <p>Aiming to master programming, web development, and software engineering.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-content">
-        <h3>শিক্ষাদান ও অনুপ্রেরণা</h3>
-        <p>বিনামূল্যে শিক্ষা প্ল্যাটফর্ম তৈরি করা — ইংরেজি, গণিত ও আইসিটি শেখাতে।</p>
-        <p>Creating a free educational platform to teach English, Math, and ICT.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-content">
-        <h3>প্রযুক্তি ছড়িয়ে দেওয়া</h3>
-        <p>গ্রামের শিশুদের হাতেও পৌঁছে দেওয়া হাই-টেক জ্ঞান ও অনুপ্রেরণা।</p>
-        <p>Spreading high-tech knowledge and inspiration to rural children.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-  <div class="timeline-dot"></div>
-  <div class="timeline-content">
-    <h3>একজন সুমানুষ হতে চাই</h3>
-    <p>নিজেকে নৈতিক, সদাচারী, বিনয়ী ও মানবিক মানুষ হিসেবে গড়ে তুলতে চাই।</p>
-    <p>I want to become a virtuous, humble, and compassionate human being.</p>
-  </div>
-</div>
-    
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-content">
-        <h3>পরিবার নিয়ে সুখের জীবন</h3>
-        <p>পরিবার-পরিজনকে নিয়ে ভালোবাসা, শান্তি ও বন্ধনে পূর্ণ জীবনযাপন — এটাই চূড়ান্ত স্বপ্ন।</p>
-        <p>Living a life full of love, peace, and bonding with family — the ultimate dream.</p>
-      </div>
-    </div>
-  </div>
-</section>
-   <!-- স্বপ্ন সেকশন -->
-  
-  
-
-  <!-- ঘড়ি সেকশন -->
-  <section>
-  <div class="clock-section-wrapper">
-    <div class="digital-clock">
-      <h2>~: সময় হলো জীবন :~</h2>
-      <div id="time"></div>
-      <div id="date-en"></div> <!-- ইংরেজি তারিখ -->
-      <div id="date-bn"></div> <!-- বাংলা তারিখ -->
-      <div id="date-hijri"></div> <!-- হিজরি তারিখ (আরবি) -->
-    </div>
-  </div>
-</section>
-   <!-- ঘড়ি সেকশন -->
-  
-    <!-- ফর্ম সেকশন -->
-<section id="contact-form" class="contact-section-wrapper">
-  <div class="contact-form">
-    <h2>~: যোগাযোগ করুন : Get in Touch :~</h2>
-    <form action="https://formspree.io/f/xzzrdrag" method="POST">
-      <div class="form-honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off"></div>
-      <div class="form-group">
-        <label for="name">আপনার নাম (Your Name)</label>
-        <input type="text" id="name" name="name" placeholder="আপনার নাম লিখুন (Enter your name)" required>
-      </div>
-      <div class="form-group">
-        <label for="email">ইমেইল ঠিকানা (Email Address)</label>
-        <input type="email" id="email" name="email" placeholder="আপনার ইমেইল লিখুন (Enter your email)" required>
-      </div>
-      <div class="form-group">
-        <label for="message">বার্তা (Message)</label>
-        <textarea id="message" name="message" rows="5" placeholder="আপনার বার্তা লিখুন (Write your message)" required></textarea>
-      </div>
-      <button type="submit" class="submit-btn">প্রেরণ করুন (Send Message)</button>
-    </form>
-  </div>
-</section>
-  <!-- ফর্ম সেকশন -->
-  
-  <!-- ফোটার সেকশন -->
-<section class="social-section">
-  <div class="social-wrapper">
-    <div class="social-links">
-      <a href="https://facebook.com/govindachandra.prokash/" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-      <a href="https://twitter.com/@GcProkash" target="_blank" rel="noopener noreferrer" title="Twitter"><i class="fab fa-x"></i></a>
-      <a href="https://t.me/GcPROKASH" target="_blank" rel="noopener noreferrer" title="Telegram"><i class="fab fa-telegram"></i></a>
-      <a href="https://instagram.com/gcprokash" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
-    </div>
-
-    <p class="site-copyright">© <span id="copyright-year">2026</span> Prokash Chandra. সর্বস্বত্ব সংরক্ষিত।</p>
-  </div>
-</section>
-   <!-- ফোটার সেকশন -->
-  <script src="script.js" defer></script>
-  
-  
+    <p>© <span id="copyright-year">2026</span> Prokash Chandra. <span data-bn>সর্বস্বত্ব সংরক্ষিত।</span><span data-en>All rights reserved.</span></p>
+  </footer>
 </body>
 </html>
