@@ -188,3 +188,23 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 });
 
+
+
+// Language and theme controls
+document.addEventListener('DOMContentLoaded', () => {
+  const languageButton = document.getElementById('language-toggle');
+  const themeButton = document.getElementById('theme-toggle');
+  const body = document.body;
+  languageButton?.addEventListener('click', () => {
+    const english = body.classList.toggle('lang-en');
+    body.classList.toggle('lang-bn', !english);
+    document.documentElement.lang = english ? 'en' : 'bn';
+    languageButton.textContent = english ? 'বাংলা' : 'English';
+  });
+  themeButton?.addEventListener('click', () => {
+    const light = body.dataset.theme !== 'light';
+    body.dataset.theme = light ? 'light' : 'dark';
+    themeButton.textContent = light ? 'Dark mode' : 'Light mode';
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', light ? '#f5f1ff' : '#100b20');
+  });
+});
